@@ -1,1 +1,1 @@
-Welcome to the TypeScript-for-CRM-Devs wiki.Lot of stuff .Still worried about Client ID
+Welcome to the TypeScript-for-CRM-Devs wiki.Lot of stuff . Thanks Jim
