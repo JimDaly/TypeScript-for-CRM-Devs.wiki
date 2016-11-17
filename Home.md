@@ -1,0 +1,1 @@
+Welcome to the TypeScript-for-CRM-Devs wiki.Lot of stuff
